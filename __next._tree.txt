@@ -1,6 +1,6 @@
-:HL["/_next/static/chunks/3qsbptcrvkpww.css","style"]
+:HL["/_next/static/chunks/1xbye86eklxol.css","style"]
 :HC["/",""]
 :HL["/media/trapp-klassisk-1600.webp","image",{"imageSrcSet":"/media/trapp-klassisk-800.webp 800w, /media/trapp-klassisk-1600.webp 1600w","imageSizes":"100vw","fetchPriority":"high"}]
 :HL["/media/styrerom-1600.webp","image",{"imageSrcSet":"/media/styrerom-800.webp 800w, /media/styrerom-1600.webp 1600w","imageSizes":"100vw","fetchPriority":"high"}]
 1:[["children",{"s":"__PAGE__","h":128}]]
-0:{"b":"G_TeuBmm_GGUgo2StI9Km","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"Aw3SxOCDl8sq3vGztQMYN","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
