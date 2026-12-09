@@ -1,33 +1,33 @@
 # Boothby Advokatfirma AS
 
-> Et moderne alternativ til tradisjonelle advokatfirmaer. Advokatfirma i Oslo med juridisk bistand og digitale juridiske tjenester for privatpersoner og næringsliv. Riktig kompetanse. Effektiv juridisk bistand.
+> Et moderne alternativ til tradisjonelle advokatfirmaer. Advokatfirma i Oslo med juridisk bistand, digitale juridiske tjenester og koordinering av relevante fagpersoner når oppdraget krever det. Riktig kompetanse. Effektiv juridisk bistand.
 
-- Firmaet består i dag av én advokat: Belinda Boothby, advokat og partner (advokatbevilling 2019).
-- Kontor i Oslo. Møter på kontoret, på video eller telefon, på norsk og engelsk.
-- Pris: timepris eller individuelt avtalt pris. Omfang, pris og vilkår avtales skriftlig før arbeidet starter. Ingen abonnement.
+- Firmaet består i dag av én advokat: Belinda Boothby, advokat og partner (advokatbevilling 2019), medlem av Den Norske Advokatforening.
+- Oslo. Møter på video eller telefon, på norsk, svensk eller engelsk.
+- Pris: timepris, fast pris eller individuelt pristilbud, eventuelt per fase. Omfang, pris og vilkår avtales skriftlig før arbeidet starter.
 - Henvendelser: bare kontaktopplysninger og valg av tjeneste på nettsiden. Fortrolige opplysninger utveksles først etter interessekonfliktkontroll og bekreftet oppdrag.
 - Kontakt: bb@boothby.no, +47 477 99 071.
 
 ## Hovedsider
-- [Privatpersoner](https://www.boothby.no/privatpersoner): testament, fremtidsfullmakt, samboeravtale, arv, bolig og arbeidsforhold
-- [Næringsliv](https://www.boothby.no/naeringsliv): avtaler, ansettelser, eierskap, styrearbeid, krav og tvister
+- [Kundegrupper](https://www.boothby.no/kunder): virksomheter, eiere og investorer, eiendomsaktører, privatpersoner og familier, advokatfirmaer og fagpersoner
+- [Tjenester etter behov](https://www.boothby.no/tjenester): behovsbaserte kategorier med tjenester og rettsområder
 - [Digitale juridiske tjenester](https://www.boothby.no/digitale-tjenester): avgrensede tjenester med pris før bestilling
-- [Juridisk outsourcing](https://www.boothby.no/juridisk-outsourcing): juridiske arbeidsoppgaver for virksomheter
-- [Rettsområder](https://www.boothby.no/rettsomrader)
+- [Juridisk outsourcing](https://www.boothby.no/juridisk-outsourcing): juridiske arbeidsoppgaver for virksomheter og advokatfirmaer
+- [Kompetanse og rettsområder](https://www.boothby.no/rettsomrader)
+- [Innsikt](https://www.boothby.no/innsikt): søkbart fagbibliotek med rettskilder
 - [Advokater](https://www.boothby.no/advokater)
-- [Priser og betingelser](https://www.boothby.no/priser-og-betingelser)
+- [Samarbeid](https://www.boothby.no/bli-en-del-av-boothby): for advokater, fagpersoner, virksomheter og medlemsorganisasjoner, uten provisjon
+- [Priser og betingelser](https://www.boothby.no/priser-og-betingelser): timepris, fast pris, pristilbud og oppdrag i faser
+- [Dekning av advokatutgifter](https://www.boothby.no/dekning-av-advokatutgifter): forsikring, fri rettshjelp og sakskostnader
 
 ## Rettsområder
-- [Selskapsrett og transaksjoner](https://www.boothby.no/rettsomrade/selskapsrett): Stiftelse, aksjonæravtaler, eierskifter, oppkjøp og kommersielle avtaler.
-- [Arbeidsrett](https://www.boothby.no/rettsomrade/arbeidsrett): Omstilling, nedbemanning, oppsigelse og ledere.
-- [Kontraktsrett](https://www.boothby.no/rettsomrade/kontraktsrett): Avtaler, forhandlinger, mislighold og reklamasjon.
-- [Tvisteløsning og prosedyre](https://www.boothby.no/rettsomrade/tvistelosning): Risikovurdering, forhandlinger og prosedyre for tingrett og lagmannsrett.
-- [Eiendomsrett](https://www.boothby.no/rettsomrade/eiendomsrett): Kjøp og salg, mangler, utleie, sameie og naboforhold.
-- [Familie, arv og eiendom](https://www.boothby.no/rettsomrade/familie-arv-eiendom): Arveoppgjør, generasjonsskifte, sameie og eiendom.
-- [Arv og generasjonsskifte](https://www.boothby.no/rettsomrade/arv-og-generasjonsskifte): Testament, fremtidsfullmakt, arveoppgjør og familiebedrift.
-- [Internasjonale forhold](https://www.boothby.no/rettsomrade/internasjonale-forhold): Utenlandske parter, lovvalg og arv over landegrensene.
-- [Teknologi, personvern og KI](https://www.boothby.no/rettsomrade/teknologi-og-ki): IT-avtaler, personvern og kvalitetssikring av KI-dokumenter.
-- [Etablering i Norge](https://www.boothby.no/rettsomrade/moving-to-norway): For selskaper, ledere og familier som flytter hit.
+- [Selskapsrett, eierforhold og styreansvar](https://www.boothby.no/rettsomrade/selskapsrett): Stiftelse, aksjonæravtaler, eierkonflikter, styrearbeid og omorganisering.
+- [Arbeidsrett](https://www.boothby.no/rettsomrade/arbeidsrett): Arbeidsavtaler, omstilling, oppsigelse, sluttavtaler og ledere.
+- [Kontraktsrett og kommersielle avtaler](https://www.boothby.no/rettsomrade/kontraktsrett): Kunde-, leverandør- og samarbeidsavtaler, forhandlinger og mislighold.
+- [Tvisteløsning og prosedyre](https://www.boothby.no/rettsomrade/tvistelosning): Prosessrisiko, forhandlinger, forlik og prosedyre for domstolene.
+- [Eiendomsrett](https://www.boothby.no/rettsomrade/eiendomsrett): Kjøp og salg, mangler, utleie, sameie og eiendom i selskap.
+- [Arv, generasjonsskifte og økonomiske familieoppgjør](https://www.boothby.no/rettsomrade/arv-og-generasjonsskifte): Testament, fremtidsfullmakt, arveoppgjør, ektepakt og familiebedrift.
+- [Compliance og virksomhetsstyring](https://www.boothby.no/rettsomrade/compliance): Styrets ansvar, interne rutiner, varsling og juridisk gjennomgang.
 
 ## Digitale juridiske tjenester
 - [Testament](https://www.boothby.no/digitale-tjenester/testament): Bestem hvem som skal arve deg, innenfor arvelovens rammer. (Standarddokument)
