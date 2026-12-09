@@ -1,0 +1,6 @@
+:HL["/_next/static/chunks/0ww-88sddtwj6.css","style"]
+:HC["/",""]
+:HL["/media/trapp-klassisk-1600.webp","image",{"imageSrcSet":"/media/trapp-klassisk-800.webp 800w, /media/trapp-klassisk-1600.webp 1600w","imageSizes":"100vw","fetchPriority":"high"}]
+:HL["/media/styrerom-1600.webp","image",{"imageSrcSet":"/media/styrerom-800.webp 800w, /media/styrerom-1600.webp 1600w","imageSizes":"100vw","fetchPriority":"high"}]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"JABGgnL0WTguzOjtFn8sM","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

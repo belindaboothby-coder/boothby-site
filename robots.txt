@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://www.boothby.no
+Sitemap: https://www.boothby.no/sitemap.xml
