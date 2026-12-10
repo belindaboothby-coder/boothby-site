@@ -6,27 +6,27 @@ Sist oppdatert: 2026-12-10. Kort versjon: https://www.boothby.no/llms.txt. Engel
 
 ## Fakta om firmaet
 - Navn: Boothby Advokatfirma AS (Boothby Advokatfirma). Organisasjonsnummer 837 147 182.
-- Advokat: Belinda Boothby, Advokat MNA · Grunnlegger og partner. Advokatbevilling 2019. Medlem av Den Norske Advokatforening.
-- Firmaet består i dag av én advokat. Ved behov koordineres relevante fagpersoner, uten henvisningsprovisjon.
+- Grunnlegger og partner: Belinda Boothby, Advokat MNA · Grunnlegger og partner. Advokatbevilling 2019. Medlem av Den Norske Advokatforening.
+- Ved behov koordineres relevante fagpersoner, uten henvisningsprovisjon.
 - Sted: Basert i Oslo – bistår klienter i hele Norge.
 - Møteform: Møter gjennomføres digitalt, per telefon eller fysisk etter nærmere avtale. Møtested avtales individuelt. Møtene holdes på norsk, svensk eller engelsk.
 - Kunder: virksomheter, eiere og investorer, eiendomsaktører, privatpersoner og familier.
 - Honorar: Ordinær timepris er 3 200–3 900 kr ekskl. mva., tilsvarende 4 000–4 875 kr inkl. mva. Avgrensede oppdrag utføres til fastpris, større oppdrag kan deles i faser eller prises individuelt, og virksomheter kan inngå rammeavtale om løpende juridisk bistand. Omfang og honorar avtales skriftlig før arbeidet starter.
-- Avgrensning: Boothby tilbyr ikke eiendomsmegling eller oppgjør ved eiendomshandel. Skatterett er avgrenset til klage- og tvistesaker overfor skattemyndighetene.
+- Avgrensning: Eiendomsmegling og oppgjør ved eiendomshandel utføres av eiendomsmegler eller oppgjørsforetak. Skatterett er avgrenset til klage- og tvistesaker overfor skattemyndighetene.
 - Kontakt: bb@boothby.no, +47 477 99 071, https://www.boothby.no/kontakt. Forespørsel: https://www.boothby.no/henvendelse. Møte: https://www.boothby.no/bestill-mote.
 
 ## Slik blir du klient
 1. Send en forespørsel med kontaktopplysninger og valg av tjeneste, eller ring.
-2. Advokaten avklarer om det foreligger en interessekonflikt.
+2. Vi avklarer om det foreligger en interessekonflikt.
 3. Du får en vurdering av hvordan saken kan følges opp, og et anslag på kostnader.
 4. Omfang, pris og vilkår avtales skriftlig før arbeidet starter.
 
 Dette er ikke en sikker kanal for innsending av fortrolige opplysninger. Ikke oppgi sensitive personopplysninger, detaljer om saken eller informasjon underlagt taushetsplikt. Fortrolige opplysninger og dokumenter utveksles først når oppdraget er bekreftet, på en sikker måte du avtaler direkte med advokaten.
 
-## Advokaten: Belinda Boothby
+## Partner: Belinda Boothby
 Profil: https://www.boothby.no/advokater/belinda-boothby
 
-Belinda Boothby forener juridisk rådgivning med økonomisk og kommersiell forståelse, og har personlig ansvar for hvert oppdrag.
+Belinda Boothby er grunnlegger og partner i Boothby Advokatfirma, og forener juridisk rådgivning med økonomisk og kommersiell forståelse.
 
 Som advokat i Elden Advokatfirma fra 2021, og partner fra juli 2022, arbeidet hun med prosedyre, forhandlinger og kontrakter. Erfaringen fra prosedyre preger rådgivningen: avtaler utformes og forhandles med kunnskap om hvordan uenigheter løses. Før Elden drev hun egen advokatpraksis, og hun har arbeidet som skattejurist i Skatteetaten.
 
@@ -374,9 +374,9 @@ En første vurdering utføres som et avgrenset oppdrag, til fastpris eller etter
 
 Avgrensede tjenester. Pris og leveringstid oppgis før bestilling.
 
-- Standarddokument: Du svarer på et digitalt spørreskjema, og dokumentet utarbeides etter en mal advokaten har godkjent. Dersom svarene viser forhold som krever vurdering, stopper leveransen for manuell kontroll før du mottar dokumentet.
-- Tilpasset med advokatkontroll: Dokumentet tilpasses din situasjon. Advokaten kontrollerer og godkjenner innholdet før levering.
-- Individuell behandling: Oppdraget behandles individuelt av advokaten. Omfang, pris og leveringstid avtales før arbeidet starter.
+- Standarddokument: Du svarer på et digitalt spørreskjema, og dokumentet utarbeides etter en mal godkjent av advokat. Dersom svarene viser forhold som krever vurdering, stopper leveransen for manuell kontroll før du mottar dokumentet.
+- Tilpasset med advokatkontroll: Dokumentet tilpasses din situasjon. Innholdet kontrolleres og godkjennes av advokat før levering.
+- Individuell behandling: Oppdraget behandles individuelt av ansvarlig advokat. Omfang, pris og leveringstid avtales før arbeidet starter.
 
 ### Testament
 https://www.boothby.no/digitale-tjenester/testament
@@ -569,12 +569,12 @@ Inkluderer:
 Leveranse: Kravbrev i PDF og Word
 
 **Kan kravet være foreldet?**
-Mange krav foreldes etter tre år. Advokaten kontrollerer fristene før brevet sendes.
+Mange krav foreldes etter tre år. Fristene kontrolleres før brevet sendes.
 
 ### Kontraktsgjennomgang
 https://www.boothby.no/digitale-tjenester/kontraktsgjennomgang
 
-Få kontrakten gjennomgått før du signerer. Advokaten gjennomgår kontrakten, markerer risiko og uklare vilkår, og foreslår konkrete endringer før du signerer eller forhandler.
+Få kontrakten gjennomgått før du signerer. Vi gjennomgår kontrakten, markerer risiko og uklare vilkår, og foreslår konkrete endringer før du signerer eller forhandler.
 
 Type: Tilpasset med advokatkontroll. For: privatpersoner og næringsliv.
 Pris: oppgis før bestilling.
@@ -761,7 +761,7 @@ Leveranse: Sluttavtale i Word og PDF
 ### Kvalitetssikring av KI-genererte dokumenter
 https://www.boothby.no/digitale-tjenester/kvalitetssikring-ki-dokumenter
 
-Advokatkontroll av avtaler og dokumenter laget med KI. KI kan lage overbevisende tekst som er feil, ufullstendig eller ikke tilpasset norsk rett. Advokaten kontrollerer dokumentet før det tas i bruk.
+Advokatkontroll av avtaler og dokumenter laget med KI. KI kan lage overbevisende tekst som er feil, ufullstendig eller ikke tilpasset norsk rett. Vi kontrollerer dokumentet før det tas i bruk.
 
 Type: Tilpasset med advokatkontroll. For: næringsliv.
 Pris: oppgis før bestilling.
@@ -816,7 +816,7 @@ Et arveoppgjør krever oversikt over verdier, gjeld, testament og arvinger. Vi b
 Privat skifte innebærer normalt ansvar for avdødes gjeld. Verdier, gjeld og mulige krav bør derfor kartlegges før erklæringen signeres.
 
 **Hva hvis arvingene ikke blir enige?**
-Vi kan bistå i forhandlinger og utforme en skifteavtale. Hvis løsning ikke oppnås, vurderes offentlig skifte eller ordinær tvist.
+Vi bistår i forhandlingene og utformer skifteavtalen. Kommer arvingene ikke til enighet, vurderes offentlig skifte eller ordinær tvist.
 
 **Kan et testament angripes?**
 Ja, blant annet ved formfeil, manglende testasjonsevne eller utilbørlig påvirkning. Vurderingen er konkret og bevisavhengig.
