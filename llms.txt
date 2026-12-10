@@ -21,12 +21,12 @@
 - [Dekning av advokatutgifter](https://www.boothby.no/dekning-av-advokatutgifter): forsikring, fri rettshjelp og sakskostnader
 
 ## Rettsområder
-- [Kontraktsrett og kommersielle avtaler](https://www.boothby.no/rettsomrade/kontraktsrett): Kunde-, leverandør- og samarbeidsavtaler, forhandlinger og mislighold.
+- [Forretningsjus og kontraktsrett](https://www.boothby.no/rettsomrade/kontraktsrett): Kunde-, leverandør- og samarbeidsavtaler, forhandlinger og mislighold.
 - [Selskapsrett, eierforhold og styreansvar](https://www.boothby.no/rettsomrade/selskapsrett): Stiftelse, aksjonæravtaler, eierkonflikter, styrearbeid og omorganisering.
 - [Eiendomsrett](https://www.boothby.no/rettsomrade/eiendomsrett): Kjøp og salg, mangler, utleie, sameie og eiendom i selskap.
 - [Arv, generasjonsskifte og økonomiske familieoppgjør](https://www.boothby.no/rettsomrade/arv-og-generasjonsskifte): Testament, fremtidsfullmakt, arveoppgjør, ektepakt og familiebedrift.
 - [Arbeidsrett](https://www.boothby.no/rettsomrade/arbeidsrett): Arbeidsavtaler, omstilling, oppsigelse, sluttavtaler og ledere.
-- [Tvisteløsning og prosedyre](https://www.boothby.no/rettsomrade/tvistelosning): Prosessrisiko, forhandlinger, forlik og prosedyre for domstolene.
+- [Forhandlinger og tvisteløsning](https://www.boothby.no/rettsomrade/tvistelosning): Forhandlinger, prosessrisiko, forlik og prosedyre for domstolene.
 - [Compliance og virksomhetsstyring](https://www.boothby.no/rettsomrade/compliance): Styrets ansvar, interne rutiner, varsling og juridisk gjennomgang.
 
 ## Digitale juridiske tjenester
