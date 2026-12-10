@@ -9,7 +9,7 @@ Sist oppdatert: 2026-12-10. Kort versjon: https://www.boothby.no/llms.txt. Engel
 - Advokat: Belinda Boothby, Advokat MNA · Grunnlegger og partner. Advokatbevilling 2019. Medlem av Den Norske Advokatforening.
 - Firmaet består i dag av én advokat. Ved behov koordineres relevante fagpersoner, uten henvisningsprovisjon.
 - Sted: Basert i Oslo – bistår klienter i hele Norge.
-- Møteform: Møter gjennomføres digitalt, per telefon eller fysisk etter nærmere avtale. Møtested avtales individuelt. Møtene holdes på norsk eller engelsk.
+- Møteform: Møter gjennomføres digitalt, per telefon eller fysisk etter nærmere avtale. Møtested avtales individuelt. Møtene holdes på norsk, svensk eller engelsk.
 - Kunder: virksomheter, eiere og investorer, eiendomsaktører, privatpersoner og familier.
 - Pris: timepris, fast pris eller individuelt pristilbud, eventuelt per fase. Omfang, pris og vilkår avtales skriftlig før arbeidet starter.
 - Avgrensning: Boothby tilbyr ikke eiendomsmegling eller oppgjør ved eiendomshandel. Skatterett er avgrenset til klage- og tvistesaker overfor skattemyndighetene.
@@ -86,7 +86,7 @@ Det som oftest skaper problemer senere, er ansvar, forsinkelse, oppsigelse og hv
 Rettighetene ved mislighold følger av avtalen og av bakgrunnsretten, for eksempel kjøpsloven. Reklamasjonsfrister kan være korte, og det som skrives til motparten i starten, kan få betydning senere. Vi vurderer hva du kan kreve, og hvordan kravet bør fremmes.
 
 **Utenlandske parter**
-Avtaler med utenlandske parter bør regulere hvilket lands lov som gjelder, og hvor en tvist skal løses. Vi utformer og gjennomgår slike avtaler på norsk og engelsk.
+Avtaler med utenlandske parter bør regulere hvilket lands lov som gjelder, og hvor en tvist skal løses. Vi utformer og gjennomgår slike avtaler på norsk, svensk og engelsk.
 
 ### Selskapsrett, eierforhold og styreansvar
 https://www.boothby.no/rettsomrade/selskapsrett
@@ -921,7 +921,7 @@ Det må reklameres innen rimelig tid etter at mangelen ble eller burde blitt opp
 
 ## In English
 
-Boothby Advokatfirma AS is an independent law firm based in Oslo, advising businesses, owners and private clients throughout Norway. Lawyer: Belinda Boothby, member of the Norwegian Bar Association, admitted 2019. Practice areas: business and contract law, company law and ownership, real property, employment law, negotiations and dispute resolution, inheritance and succession, compliance. Meetings are held digitally, by telephone or in person by arrangement, in Norwegian or English. Fees are agreed in writing before work starts. Contact: bb@boothby.no, +47 477 99 071. More: https://www.boothby.no/en
+Boothby Advokatfirma AS is an independent law firm based in Oslo, advising businesses, owners and private clients throughout Norway. Lawyer: Belinda Boothby, member of the Norwegian Bar Association, admitted 2019. Practice areas: business and contract law, company law and ownership, real property, employment law, negotiations and dispute resolution, inheritance and succession, compliance. Meetings are held digitally, by telephone or in person by arrangement, in Norwegian, Swedish or English. Fees are agreed in writing before work starts. Contact: bb@boothby.no, +47 477 99 071. More: https://www.boothby.no/en
 
 ## Viktig
 - Informasjon på nettstedet er generell og erstatter ikke individuell juridisk rådgivning.

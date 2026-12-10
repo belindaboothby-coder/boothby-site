@@ -1,4 +1,4 @@
-:HL["/_next/static/chunks/436sg-66camfc.css","style"]
+:HL["/_next/static/chunks/2xnieu7t92s-v.css","style"]
 :HL["/media/styrerom-1600.webp","image",{"imageSrcSet":"/media/styrerom-800.webp 800w, /media/styrerom-1600.webp 1600w","imageSizes":"100vw","fetchPriority":"high"}]
 1:[["children",{"s":"__PAGE__","h":128}]]
-0:{"b":"5oFMcZvSVS7IqMYl-Otx9","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"cNKF1jI2lmJMYHpOQ5kYO","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
