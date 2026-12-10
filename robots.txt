@@ -1,5 +1,21 @@
 User-Agent: *
 Allow: /
 
+User-Agent: OAI-SearchBot
+User-Agent: ChatGPT-User
+User-Agent: GPTBot
+User-Agent: Claude-SearchBot
+User-Agent: Claude-User
+User-Agent: ClaudeBot
+User-Agent: PerplexityBot
+User-Agent: Perplexity-User
+User-Agent: Google-Extended
+User-Agent: Bingbot
+User-Agent: Applebot
+User-Agent: Applebot-Extended
+User-Agent: DuckAssistBot
+User-Agent: MistralAI-User
+Allow: /
+
 Host: https://www.boothby.no
 Sitemap: https://www.boothby.no/sitemap.xml
