@@ -1,0 +1,6 @@
+# Sikkerhetskontakt for www.boothby.no (RFC 9116).
+# Ikke send fortrolige klientopplysninger hit.
+Contact: mailto:bb@boothby.no
+Expires: 2027-12-01T00:00:00.000Z
+Preferred-Languages: no, en
+Canonical: https://www.boothby.no/.well-known/security.txt
