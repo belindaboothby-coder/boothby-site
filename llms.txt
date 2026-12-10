@@ -1,11 +1,11 @@
 # Boothby Advokatfirma AS
 
-> Et moderne alternativ til tradisjonelle advokatfirmaer. Advokatfirma i Oslo med juridisk bistand, digitale juridiske tjenester og koordinering av relevante fagpersoner når oppdraget krever det. Riktig kompetanse. Effektiv juridisk bistand.
+> Boothby er et uavhengig advokatfirma som bistår virksomheter, eiere og privatpersoner. Vi kombinerer juridisk kompetanse, kommersiell forståelse og effektive arbeidsformer. Basert i Oslo, med digitale juridiske tjenester og koordinering av relevante fagpersoner når oppdraget krever det.
 
 - Firmaet består i dag av én advokat: Belinda Boothby, Advokat MNA · Grunnlegger og partner (advokatbevilling 2019), medlem av Den Norske Advokatforening.
 - Basert i Oslo, bistår klienter i hele Norge. Møter på video eller telefon, på norsk eller engelsk.
 - Pris: timepris, fast pris eller individuelt pristilbud, eventuelt per fase. Omfang, pris og vilkår avtales skriftlig før arbeidet starter.
-- Henvendelser: bare kontaktopplysninger og valg av tjeneste på nettsiden. Fortrolige opplysninger utveksles først etter interessekonfliktkontroll og bekreftet oppdrag.
+- Henvendelser: bare kontaktopplysninger og valg av tjeneste på nettsiden. Fortrolige opplysninger utveksles først etter kontroll av interessekonflikter og bekreftet oppdrag.
 - Kontakt: bb@boothby.no, +47 477 99 071.
 
 ## Hovedsider
@@ -44,7 +44,7 @@
 - [Arbeidsavtale](https://www.boothby.no/digitale-tjenester/arbeidsavtale): Arbeidsavtale som oppfyller arbeidsmiljølovens minstekrav. (Standarddokument)
 - [Konsulentavtale](https://www.boothby.no/digitale-tjenester/konsulentavtale): Avtale med selvstendig konsulent eller oppdragstaker. (Tilpasset med advokatkontroll)
 - [Taushetserklæring (NDA)](https://www.boothby.no/digitale-tjenester/taushetserklaering): Beskytt fortrolig informasjon før dere deler den. (Standarddokument)
-- [Aksjonæravtale](https://www.boothby.no/digitale-tjenester/aksjonaeravtale): Avtale mellom eierne om styring, eierskifte og exit. (Tilpasset med advokatkontroll)
+- [Aksjonæravtale](https://www.boothby.no/digitale-tjenester/aksjonaeravtale): Avtale mellom eierne om styring, salg av aksjer og eierskifte. (Tilpasset med advokatkontroll)
 - [Styreprotokoll](https://www.boothby.no/digitale-tjenester/styreprotokoll): Protokoll fra styremøte etter aksjeloven. (Standarddokument)
 - [Generalforsamlingsprotokoll](https://www.boothby.no/digitale-tjenester/generalforsamlingsprotokoll): Protokoll fra ordinær eller ekstraordinær generalforsamling. (Standarddokument)
 - [Leverandøravtale](https://www.boothby.no/digitale-tjenester/leverandoravtale): Avtale om kjøp eller levering av varer og tjenester. (Tilpasset med advokatkontroll)
