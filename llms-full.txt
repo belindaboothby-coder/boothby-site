@@ -110,7 +110,7 @@ Styret skal sørge for at selskapet til enhver tid har forsvarlig egenkapital og
 Vi bistår med styreinstruks, årshjul, protokoller og vurderinger av konkrete beslutninger, og med rådgivning til styremedlemmer som er usikre på sin egen stilling.
 
 **Skatt og regnskap**
-Selskapsrettslige valg har ofte skattemessige og regnskapsmessige sider. Vi ser dem i sammenheng og involverer revisor eller regnskapsfører når saken krever det, etter avtale med deg.
+Selskapsrettslige valg kan ha skattemessige og regnskapsmessige sider. Vi ser dem i sammenheng og involverer revisor eller regnskapsfører når saken krever det, etter avtale med deg.
 
 ### Eiendomsrett
 https://www.boothby.no/rettsomrade/eiendomsrett
@@ -177,7 +177,7 @@ Typiske oppdrag:
 
 **Frister ved oppsigelse og avskjed**
 En arbeidstaker som vil kreve forhandlinger om en oppsigelse eller avskjed, må varsle arbeidsgiveren skriftlig innen to uker (arbeidsmiljøloven § 17-3). Søksmålsfristen er åtte uker, eller seks måneder dersom bare erstatning kreves (§ 17-4). Når fristene begynner å løpe, avhenger av saken.
-For arbeidsgivere er saksbehandlingen før en oppsigelse ofte det som avgjør risikoen ved en senere tvist. Vi går gjennom grunnlaget, dokumentasjonen og drøftelsene før beslutningen tas.
+For arbeidsgivere har saksbehandlingen før en oppsigelse betydning ved en senere tvist. Vi går gjennom grunnlaget, dokumentasjonen og drøftelsene før beslutningen tas.
 
 **Sluttavtaler**
 En sluttavtale avslutter arbeidsforholdet etter enighet og innebærer normalt at arbeidstakeren gir avkall på krav. Vi vurderer vilkårene, sluttvederlaget og formuleringene for den parten vi representerer, og forhandler der det er grunnlag for det.
@@ -198,7 +198,7 @@ Typiske oppdrag:
 
 **Før saken føres**
 Beslutningen om å gå til sak bør bygge på en vurdering av bevisene, de rettslige spørsmålene og kostnadene, også risikoen for å måtte dekke motpartens saksomkostninger. Du får en skriftlig vurdering av dette før det tas stilling til videre prosess.
-Mange tvister løses best ved forhandling. Det forutsetter at kravet er godt dokumentert, og at partene vet hva alternativet koster.
+Forhandling kan spare partene for tid og kostnader til rettssak. Det forutsetter at kravet er godt dokumentert, og at partene vet hva alternativet koster.
 
 **For domstolene**
 Når saken må avgjøres av domstolene, bistår vi gjennom hele prosessen: stevning eller tilsvar, bevis, saksforberedelse og hovedforhandling.
@@ -260,7 +260,7 @@ Vi bistår arbeidsgivere og arbeidstakere ved arbeidsavtaler, omstilling, oppsig
 Fristen for å kreve forhandlinger er normalt to uker fra oppsigelsen fant sted. Søksmålsfristen er som hovedregel åtte uker dersom du krever at oppsigelsen er ugyldig, og seks måneder dersom du bare krever erstatning. Vi avklarer hvilke frister som gjelder i din sak.
 
 **Bør jeg signere en sluttavtale med en gang?**
-Ikke før den er gjennomgått. En sluttavtale innebærer ofte fraskrivelse av rettigheter. Vi vurderer om vilkårene er rimelige og forhandler endringer der det er grunnlag for det.
+Ikke før den er gjennomgått. En sluttavtale kan innebære at du gir avkall på rettigheter. Vi vurderer om vilkårene er rimelige og forhandler endringer der det er grunnlag for det.
 
 **Kan dere bistå både arbeidsgiver og arbeidstaker?**
 Vi fører ikke begge parter i samme sak, men vi bistår arbeidsgivere i én sak og arbeidstakere i en annen. Kontrollen av interessekonflikter sikrer at vi ikke representerer motparter.
@@ -299,7 +299,7 @@ En tvist skal vurderes før den føres. Vi gir en nøktern analyse av bevis, pro
 - Inndrivelse av krav
 
 **Hvor lang tid tar en rettssak?**
-Det varierer med domstolens kapasitet og sakens kompleksitet. Fra stevning til hovedforhandling er det ofte flere måneder. Vi gir et konkret anslag for din sak etter at vi har vurdert bevis og omfang.
+Det varierer med domstolens kapasitet og sakens kompleksitet. Fra stevning til hovedforhandling kan det gå flere måneder. Vi gir et konkret anslag for din sak etter at vi har vurdert bevis og omfang.
 
 **Hva koster det å føre en tvist?**
 Utgifter består av honorar, rettsgebyr og eventuelt sakkyndige. Vi avklarer et budsjett tidlig og vurderer løpende om forlik vil være et bedre valg enn videre prosess.
@@ -450,7 +450,7 @@ Inkluderer:
 Leveranse: Samboeravtale i PDF og Word
 
 **Arver samboere hverandre?**
-Bare i begrenset grad, og særlig når dere har felles barn. Testament er ofte nødvendig.
+Samboere som har, har hatt eller venter barn sammen, har rett til arv på fire ganger folketrygdens grunnbeløp etter arveloven § 12. Andre samboere arver ikke hverandre etter loven. Skal samboeren arve mer, eller har dere ikke felles barn, må det opprettes testament.
 
 ### Ektepakt
 https://www.boothby.no/digitale-tjenester/ektepakt
@@ -478,7 +478,7 @@ Ja, for å få rettsvern mot kreditorer må den tinglyses i Ektepaktregisteret.
 ### Gjeldsbrev
 https://www.boothby.no/digitale-tjenester/gjeldsbrev
 
-Dokumenter et lån mellom privatpersoner. Et gjeldsbrev dokumenterer lånebeløp, rente og tilbakebetaling, og gjør kravet enklere å inndrive om noe skulle gå galt.
+Dokumenter et lån mellom privatpersoner. Et gjeldsbrev dokumenterer lånebeløp, rente og tilbakebetaling, og gjør kravet enklere å inndrive hvis lånet ikke betales tilbake som avtalt.
 
 Type: Standarddokument. For: privatpersoner.
 Pris: oppgis før bestilling.
@@ -533,7 +533,7 @@ Leveranse: Leieavtale i PDF og Word
 ### Klagebrev
 https://www.boothby.no/digitale-tjenester/klagebrev
 
-Reklamasjon eller klage til selger, håndverker eller tjenesteyter. En presis reklamasjon sikrer rettighetene dine og gir motparten en tydelig frist. Brevet utarbeides etter forbrukerkjøpsloven, håndverkertjenesteloven eller avtalen.
+Reklamasjon eller klage til selger, håndverker eller tjenesteyter. Reklamerer du i tide, beholder du retten til å gjøre mangelen gjeldende. Brevet setter frem kravet, gir motparten en tydelig frist og utarbeides etter forbrukerkjøpsloven, håndverkertjenesteloven eller avtalen.
 
 Type: Standarddokument. For: privatpersoner.
 Pris: oppgis før bestilling.
@@ -569,7 +569,7 @@ Inkluderer:
 Leveranse: Kravbrev i PDF og Word
 
 **Kan kravet være foreldet?**
-Mange krav foreldes etter tre år. Fristene kontrolleres før brevet sendes.
+Den alminnelige foreldelsesfristen er tre år etter foreldelsesloven § 2, og enkelte krav har andre frister. Fristene kontrolleres før brevet sendes.
 
 ### Kontraktsgjennomgang
 https://www.boothby.no/digitale-tjenester/kontraktsgjennomgang
