@@ -2,7 +2,7 @@
 
 > Et moderne alternativ til tradisjonelle advokatfirmaer. Advokatfirma i Oslo med juridisk bistand, digitale juridiske tjenester og koordinering av relevante fagpersoner når oppdraget krever det. Riktig kompetanse. Effektiv juridisk bistand.
 
-Sist oppdatert: 2026-12-13. Kort versjon: https://www.boothby.no/llms.txt. Engelsk side: https://www.boothby.no/en.
+Sist oppdatert: 2026-12-15. Kort versjon: https://www.boothby.no/llms.txt. Engelsk side: https://www.boothby.no/en.
 
 ## Fakta om firmaet
 - Navn: Boothby Advokatfirma AS (Boothby Advokatfirma). Organisasjonsnummer 837 147 182.
@@ -784,6 +784,13 @@ https://www.boothby.no/juridisk/oppsigelse-og-avskjed
 
 Ved oppsigelse og avskjed løper det korte frister. Vi avklarer rettsstillingen, sikrer dokumentasjonen og vurderer om saken bør løses gjennom forhandling eller prosess.
 
+**Rask avklaring av frister og risiko**
+Vi gjennomgår arbeidsavtalen, begrunnelsen, saksbehandlingen og hendelsesforløpet. Vurderingen munner ut i konkrete handlingsalternativer og en realistisk vurdering av kostnad og risiko.
+For arbeidsgivere kvalitetssikrer vi prosessen før beslutningen tas. For arbeidstakere vurderer vi gyldighet, retten til å stå i stillingen og grunnlaget for forhandlinger eller krav.
+
+**Forhandling eller domstolsbehandling**
+Mange saker bør løses gjennom en sluttavtale. Der løsning ikke er mulig, forbereder vi saken med vekt på bevis, frister og prosessrisiko.
+
 **Hvor raskt må jeg reagere på en oppsigelse?**
 Fristen for å kreve forhandlinger er normalt to uker. Andre frister kan gjelde for søksmål og erstatning. Få fristene avklart straks.
 
@@ -796,7 +803,18 @@ Ja, men aldri begge sider i samme sak. Alle nye henvendelser kontrolleres for in
 ### Aksjonærtvist og eierkonflikt
 https://www.boothby.no/juridisk/aksjonaertvist
 
-Når eierne er uenige, kan verdier og drift raskt bli satt under press. Vi kartlegger rettigheter, beslutningsmyndighet og reelle løsningsalternativer før konflikten låser selskapet.
+Ved en aksjonærkonflikt starter vi med beslutningen dere står fast i. Vi ser på hvem som kan avgjøre saken, hva selskapet trenger for å holde driften i gang og om en eier ønsker å selge.
+
+**Når to aksjonærer eier 50 prosent hver**
+Tenk at én eier vil investere i nytt utstyr, mens den andre ønsker å selge seg ut. Vi skiller da mellom det som må avklares for å drive selskapet videre, og det eierne må bli enige om ved et salg.
+Ved et mulig utkjøp sammenligner vi pris, tidspunkt for betaling og sikkerhet for oppgjøret. Hvis en av eierne har stilt personlig garanti for selskapets lån, tar vi også opp garantien i forhandlingene.
+
+**Kontroll på avtaler og selskapsrett**
+Vi gjennomgår aksjonæravtale, vedtekter, protokoller, fullmakter og kommunikasjon mellom partene. Samtidig vurderes minoritetsvern, habilitet, lojalitetsplikt og mulig ansvar.
+Den juridiske posisjonen ses i sammenheng med selskapets økonomi og partenes behov for en gjennomførbar løsning.
+
+**Strategi for løsning**
+Aktuelle spor kan være forhandling, kjøp eller salg av aksjer, endret styring, gransking, midlertidige tiltak eller domstolsbehandling. Vi prioriterer tiltak som bevarer verdier og handlingsrom.
 
 **Hva bør jeg samle før første vurdering?**
 Aksjonæravtale, vedtekter, siste protokoller, relevante avtaler og sentral korrespondanse gir normalt et godt utgangspunkt.
@@ -812,6 +830,13 @@ https://www.boothby.no/juridisk/arveoppgjor-og-skifte
 
 Et arveoppgjør krever oversikt over verdier, gjeld, testament og arvinger. Vi bistår med struktur, fremdrift og juridiske avklaringer når boet skal fordeles.
 
+**Fra kartlegging til fordeling**
+Vi avklarer hvem som er arvinger, hvilke disposisjoner som er bindende, og hvordan eiendeler og gjeld skal håndteres. Ved behov samarbeider vi med takstmann, revisor og andre rådgivere.
+Målet er et dokumentert oppgjør som kan gjennomføres og avsluttes uten unødvendig konflikt.
+
+**Når arvingene er uenige**
+Uenighet gjelder ofte verdsettelse, tidligere gaver, testament eller bruk av eiendom. Vi vurderer bevisbildet og muligheten for forlik før offentlig skifte eller domstolsbehandling.
+
 **Bør jeg overta boet privat?**
 Privat skifte innebærer normalt ansvar for avdødes gjeld. Verdier, gjeld og mulige krav bør derfor kartlegges før erklæringen signeres.
 
@@ -826,6 +851,13 @@ https://www.boothby.no/juridisk/samboeravtale-og-samboeroppgjor
 
 Vi hjelper samboere med å avtale hvem som eier hva. Ved et brudd går vi gjennom dokumentasjonen for eierskap, innbetalinger og gjeld før vi vurderer oppgjøret.
 
+**Avtale før konflikten oppstår**
+En samboeravtale bør regulere eierandeler, løpende utgifter, gjeld, investeringer og hva som skjer ved brudd eller dødsfall. Avtalen må samsvare med skjøte, låneforhold og eventuelt testament.
+Vi tilpasser dokumentene til den faktiske økonomien, ikke en standardmodell.
+
+**Økonomisk oppgjør etter brudd**
+Vi kartlegger eierforhold, bidrag til bolig og andre verdier, gjeld og mulige vederlagskrav. Deretter vurderes forhandling, salg, overtakelse eller rettslige skritt.
+
 **Deler samboere alt likt ved brudd?**
 Nei. Utgangspunktet er at hver beholder det vedkommende eier. Sameie, avtaler og konkrete bidrag kan påvirke oppgjøret.
 
@@ -838,7 +870,18 @@ Ofte. Samboeres arverett er begrenset og avhenger blant annet av felles barn. Sa
 ### Sluttavtale
 https://www.boothby.no/juridisk/sluttavtale
 
-En sluttavtale avslutter arbeidsforholdet på avtalte vilkår. Før signering bør kompensasjon, oppsigelsestid, ferie, bonus, attest og begrensninger vurderes samlet.
+Hvor mye får du utover lønnen i oppsigelsestiden? Vi går gjennom sluttpakken med deg, sammenligner den med arbeidsavtalen og foreslår hvilke vilkår du bør forhandle om.
+
+**Verdien av sluttpakken**
+Et regneeksempel med 80 000 kroner i månedslønn og tre måneders oppsigelsestid viser hvorfor ordlyden betyr noe. Seks månedslønner inkludert oppsigelsestiden gir 480 000 kroner totalt. Seks månedslønner i tillegg til oppsigelsestiden gir 720 000 kroner. Forskjellen er 240 000 kroner før skatt.
+For ledere går vi også gjennom bonusavtaler, opsjoner og vilkårene for å begynne i ny jobb. Vi setter opp beløp og utbetalingsdatoer slik at du kan sammenligne tilbudene på samme grunnlag.
+
+**Vurdering før du signerer**
+Vi gjennomgår avtalen opp mot arbeidskontrakten, bakgrunnen for tilbudet og rettighetene som eventuelt fraskrives.
+Vurderingen omfatter også praktiske konsekvenser for lønn, ferie, bonus, pensjon, attest, dagpenger og konkurranseklausuler.
+
+**Forhandling av vilkår**
+Når det er grunnlag for det, forhandler vi om kompensasjon, fratredelsestidspunkt, arbeidsplikt, kommunikasjon og øvrige vilkår. For virksomheter utarbeider vi avtaler som reduserer etterfølgende risiko.
 
 **Hvor lang frist bør jeg be om?**
 Be om tilstrekkelig tid til juridisk gjennomgang. Fristen bør stå i forhold til avtalens omfang og situasjonens alvor.
@@ -854,6 +897,13 @@ https://www.boothby.no/juridisk/nedbemanning-og-omstilling
 
 En nedbemanning må være forretningsmessig begrunnet og gjennomføres forsvarlig. Vi bistår med struktur, dokumentasjon og risikovurdering fra planlegging til gjennomføring.
 
+**Beslutningsgrunnlag og utvelgelse**
+Vi avklarer behovet, utvelgelseskretsen og kriteriene, og sikrer at vurderingene dokumenteres før beslutninger treffes.
+Kompetanse, ansiennitet, sosiale forhold og annet passende arbeid må vurderes konkret.
+
+**Gjennomføring og kommunikasjon**
+Vi bistår med informasjon, drøftelsesmøter, protokoller, oppsigelser og eventuelle sluttavtaler. For ansatte vurderer vi om prosessen og utvelgelsen er saklig.
+
 **Må ansiennitet alltid følges?**
 Ansiennitet kan ha stor vekt, særlig der tariffavtale gjelder, men vurderingen avhenger av rettsgrunnlaget og virksomhetens dokumenterte behov.
 
@@ -868,6 +918,13 @@ https://www.boothby.no/juridisk/aksjonaeravtale
 
 En aksjonæravtale skal regulere samarbeidet før uenigheten oppstår. Vi utarbeider og vurderer avtaler som er tilpasset eierskap, kapitalbehov og beslutningsstruktur.
 
+**Avtalen må speile virksomheten**
+Vi avklarer eiernes mål, roller, finansiering og risikofordeling før bestemmelsene utformes.
+Avtalen koordineres med vedtekter, arbeidsavtaler, opsjoner og andre selskapsdokumenter.
+
+**Kontroll ved endringer og eierskifte**
+Salg, forkjøpsrett, medsalgsrett, medsalgsplikt, verdsettelse og mekanismer for å løse fastlåste situasjoner må være gjennomførbare når de faktisk skal brukes.
+
 **Er aksjonæravtale nødvendig når vi er venner?**
 Ja, ofte særlig da. Avtalen skaper forutsigbarhet når roller, økonomi eller livssituasjon endres.
 
@@ -880,7 +937,18 @@ Ja, dersom partene blir enige og endringen gjennomføres i samsvar med avtalens 
 ### Skilsmisse og økonomisk oppgjør
 https://www.boothby.no/juridisk/skilsmisse-og-okonomisk-oppgjor
 
-Et økonomisk oppgjør etter samlivsbrudd krever oversikt over eiendeler, gjeld, avtaler og dokumentasjon. Vi avklarer rettighetene og søker en gjennomførbar løsning.
+Skal én av dere overta boligen, eller eier en av dere et selskap? Vi kartlegger verdier og gjeld, vurderer krav om skjevdeling og forhandler om det økonomiske oppgjøret.
+
+**Når en ektefelle eier aksjer i eget selskap**
+Hvis en av dere eier et holdingselskap, begynner vi med en oversikt over hvilke selskaper det eier og hvordan aksjene ble finansiert. Årsregnskap, aksjonæravtale og dokumentasjon fra da aksjene ble kjøpt, gir et utgangspunkt for vurderingen.
+Vi skiller mellom uenighet om hva aksjene er verdt og uenighet om hvilke verdier som skal deles. Deretter ser vi på hvordan et oppgjør kan finansieres hvis én skal beholde selskapet og den andre skal overta boligen.
+
+**Kartlegging av verdier og krav**
+Vi gjennomgår formue, gjeld, bolig, selskapsverdier, ektepakt, arv og gaver. Deretter vurderes felleseie, særeie, skjevdeling og eventuelle vederlagskrav.
+Verdsettelsestidspunkt og dokumentasjon kan få stor betydning for resultatet.
+
+**Avtale eller formelt skifte**
+Vi bistår i forhandlinger og utarbeider skifteavtale. Dersom partene ikke blir enige, vurderes offentlig skifte eller andre rettslige skritt.
 
 **Betyr felleseie at alt eies likt?**
 Nei. Felleseie er en delingsregel, ikke en eierregel. Først må det avklares hvem som eier hva og hvilke verdier som inngår i oppgjøret.
@@ -896,6 +964,13 @@ https://www.boothby.no/juridisk/testament-og-arveplanlegging
 
 Et testament gir kontroll innenfor arvelovens rammer. Vi utformer dokumenter som tar hensyn til familie, eierskap og hvordan verdiene skal fordeles.
 
+**Planlegging av fordelingen**
+Vi kartlegger arvinger, pliktdelsregler, ektefelle eller samboer, særkullsbarn, eiendom og selskapsverdier.
+Testamentet vurderes sammen med ektepakt, samboeravtale, begunstigelser, forsikringer og fremtidsfullmakt.
+
+**Formkrav og gjennomføring**
+Et testament må oppfylle strenge formkrav. Vi sørger for tydelig innhold, korrekt vitneprosedyre og praktiske bestemmelser som reduserer senere tvil.
+
 **Kan jeg bestemme fritt i testament?**
 Ikke fullt ut. Ektefelle og livsarvinger kan ha lovbestemte minimumsrettigheter som begrenser disposisjonsfriheten.
 
@@ -909,6 +984,13 @@ Det kan oppbevares i tingretten, slik at det registreres og blir funnet ved død
 https://www.boothby.no/juridisk/eiendomstvist-og-sameie
 
 Tvister om eiendom handler ofte om både store verdier og praktisk bruk. Vi kartlegger eierskap, avtaler, dokumentasjon og mulige løsninger.
+
+**Eierskap, bruk og kostnader**
+Vi vurderer skjøte, sameieavtale, finansiering, innbetalinger, bruksordning og fordeling av kostnader.
+Ved oppløsning av sameie vurderes frivillig salg, overtakelse, verdsettelse og eventuelt krav om tvangssalg.
+
+**Mangler og avtalebrudd**
+Ved kjøp og salg av eiendom vurderer vi kontrakt, opplysninger, reklamasjon, dokumentasjon og økonomisk tap før krav fremmes eller besvares.
 
 **Kan en sameier kreve eiendommen solgt?**
 Som utgangspunkt kan en sameier kreve sameiet oppløst, men avtaler og særlige forhold kan påvirke hvordan og når det skjer.
